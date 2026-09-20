@@ -65,48 +65,111 @@ window.I18N_STRINGS = {
       title: "Work & education",
       experience: "Experience",
       education: "Education",
-      lecourtPlace: "Technopark, Agadir",
-      esefaPlace: "Agadir",
+      lecourtPlace: "Technopark Agadir",
+      esefaPlace: "Agadir, Morocco",
       location: "Location:",
       position: "Job Position:",
       responsibilities: "Responsibilities:",
       remote: "Remote",
+      onSite: "On-site",
       fullTime: "Full-Time",
+      contract: "Contract",
       internship: "Internship",
-      alternance: "Work-study",
+      alternance: "Apprenticeship",
       freelance: "Freelance",
-      pyramideTitle: "Full Stack Developer - PYRAMIDE APP SARL AU",
+      pyramideTitle: "Full Stack Developer - Pyramide",
       pyramideRole: "Full Stack Developer",
-      pyramideCompany: "PYRAMIDE APP SARL AU",
+      pyramideCompany: "Pyramide",
       pyramideDates: "Jul 2024 — Present",
       pyramideAltDates: "Nov 2025 — Present",
-      pyramideAltPlace: "Argenteuil, France",
-      pyramideAltB1: "Moved to France for a work-study program, continuing the same platform.",
-      pyramideFtDates: "Jul 2024 — Nov 2025",
-      pyramideB1: "Job and learning platform with Vue.js, TailwindCSS, and Inertia.js.",
-      pyramideB2: "Laravel APIs, MySQL, and third-party integrations.",
-      pyramideB3: "Security, updates, and ongoing maintenance.",
+      pyramideAltPlace: "Paris, Île-de-France, France",
+      pyramideAltIntro:
+        "Continued the development and scaling of Pyramide App, a multi-tenant platform now serving 19 schools and thousands of candidates and companies.",
+      pyramideAltB1:
+        "Multi-Tenant Architecture: Scaled the platform to support 19 schools, with secure data isolation across thousands of candidates, companies, applications, and job offers.",
+      pyramideAltB2:
+        "Server Architecture & Performance: Split the infrastructure into dedicated web and database servers to optimize performance, reduce bottlenecks, and handle growing platform usage.",
+      pyramideAltB3:
+        "Redis & Queues: Integrated Redis for caching, user sessions, and background jobs, reducing database load during peak periods.",
+      pyramideAltB4:
+        "Database Optimization: Optimized complex MySQL queries and search filters to keep large datasets fast and responsive.",
+      pyramideAltB5:
+        "External Integrations: Developed and maintained integrations with Ypareo API, Microsoft Outlook, SMTP, and Brevo for data synchronization, meeting management, and automated communications.",
+      pyramideFtDates: "Jul 2024 — Oct 2025",
+      pyramideFtPlace: "Marrakech, Morocco",
+      pyramideIntro:
+        "Led the initial design and full-stack development of Pyramide App, a platform connecting candidates, training schools, and hiring companies.",
+      pyramideB1:
+        "Platform Architecture: Designed UML workflows and the MySQL database from scratch to manage thousands of profiles, training programs, and job offers.",
+      pyramideB2:
+        "4 User Portals: Built dedicated spaces for candidates, schools, companies, and admins using Laravel and Vue.js.",
+      pyramideB3:
+        "Recruitment Workflows: Developed candidate/staff meeting reservations, application management, job offers, and communication tools.",
+      pyramideB4:
+        "API & Integrations: Integrated the Ypareo API, Microsoft Outlook, SMS, SMTP, and email services to automate data exchange, calendars, and communications.",
+      pyramideB5:
+        "Modern UI: Built responsive interfaces with Vue.js and Tailwind CSS for a fast single-page experience.",
       lecourtTitle: "Full Stack Developer - Lecourt Consulting",
       lecourtRole: "Full Stack Developer",
       lecourtCompany: "Lecourt Consulting",
       lecourtSpan: "Apr 2023 — Jun 2024",
       lecourtDates: "Jun 2023 — Jun 2024",
-      lecourtB1: "Product features and web scraping for client projects.",
+      lecourtIntro:
+        "Developed and delivered scalable web platforms, SaaS products, and e-commerce solutions, covering production deployment, payments, real-time features, and large-scale data management.",
+      lecourtB1:
+        "Créer Mon Entreprise: Took the platform from MVP to production, deploying on VPS infrastructure and integrating Stripe payments, WebSockets live chat, and automated legal document workflows.",
+      lecourtB2:
+        "Annuaire Franchise: Built and maintained a platform serving 3,000+ active franchises across France, using React, Tailwind CSS, Laravel API, Stripe subscriptions, and WebSockets.",
+      lecourtB3:
+        "Votre Assistant Marketing Maroc: Developed a customizable e-commerce platform with dynamic product catalogs and an admin dashboard using Laravel, Livewire, and Alpine.js, allowing stores to manage their products and data independently.",
       wpTitle: "WordPress Developer",
       wpRole: "WordPress Developer",
       wpCompany: "Freelance",
-      wpDates: "Apr 2022 — Present",
-      wpB1: "Custom themes, plugins, and site performance.",
-      internTitle: "Full Stack Laravel Developer - Lecourt Consulting",
-      internRole: "Laravel Developer",
+      wpDates: "Apr 2022 — Aug 2024",
+      wpIntro:
+        "Delivered custom WordPress websites and tools for multiple clients, handling projects from design to live deployment.",
+      wpB1:
+        "Custom Development: Built lightweight custom themes and plugins, avoiding heavy page builders and unnecessary dependencies.",
+      wpB2:
+        "Performance & SEO: Developed responsive interfaces with CSS, improving page speed, mobile experience, and search engine visibility.",
+      wpB3:
+        "Full Project Ownership: Managed projects from initial design and development through testing and production deployment.",
+      internTitle: "Full Stack Developer - Lecourt Consulting",
+      internRole: "Full Stack Developer",
       internCompany: "Lecourt Consulting",
-      internDates: "Apr 2023 — Jun 2023",
-      internB1: "Contributed to Laravel product work.",
-      esefaTitle: "Full Stack PHP Developer - School of Education and Training, Agadir",
-      esefaRole: "PHP Developer",
-      esefaCompany: "ESEF Agadir",
+      internDates: "Apr 2023 — May 2023",
+      internIntro:
+        "Built the core MVP of Créer Mon Entreprise, an online platform helping entrepreneurs in France create their businesses.",
+      internB1:
+        "Database & Architecture: Designed the relational database and application structure from scratch.",
+      internB2:
+        "4 User Portals: Built interfaces for customers, accountants, admins, and super-admins using Laravel and Livewire.",
+      internB3:
+        "Document Automation: Added dynamic PDF generation for legal forms ready for digital signatures.",
+      esefaTitle: "Full Stack Developer - ESEFA, Ibn Zohr University of Agadir",
+      esefaRole: "Full Stack Developer",
+      esefaCompany: "ESEFA — Ibn Zohr University of Agadir",
       esefaDates: "Apr 2022 — May 2022",
-      esefaB1: "Absence manager for professors: classes, students, attendance.",
+      esefaIntro:
+        "Built a web application to manage school attendance online, replacing paper attendance sheets for all classes and students.",
+      esefaB1:
+        "Managed school data: Designed and managed a MySQL database for hundreds of students, classes, and study modules.",
+      esefaB2:
+        "Built the full system: Developed the project from front-end screens and CSS to back-end logic and authentication.",
+      esefaB3:
+        "Simplified daily attendance: Teachers can log in, view their classes, and record absences quickly and easily.",
+      eduInstaTitle: "Project Director in Secure IT Infrastructures",
+      eduInstaSchool: "Institut National Supérieur des Technologies Avancées",
+      eduInstaDates: "Sep 2025 — Aug 2027",
+      eduInstaB1: "Cybersecurity",
+      eduInstaB2: "DevOps CI/CD · Docker",
+      eduInstaB3: "Cloud · Azure",
+      eduInstaB4: "Java Spring Boot",
+      eduInstaB5: "ITIL · Kanban",
+      eduInstaB6: "Agile",
+      eduInstaB7: "Deep Learning",
+      eduInstaB8: "Networks · CCNA",
+      eduInstaB9: "Power BI",
       edu1Title: "B.Sc. Computer Systems & Software Engineering",
       edu1School: "EST Essaouira",
       edu1B1: "MERN",
@@ -235,48 +298,111 @@ window.I18N_STRINGS = {
       title: "Expérience & formation",
       experience: "Expérience",
       education: "Formation",
-      lecourtPlace: "Technopark, Agadir",
-      esefaPlace: "Agadir",
+      lecourtPlace: "Technopark Agadir",
+      esefaPlace: "Agadir, Maroc",
       location: "Lieu :",
       position: "Poste :",
       responsibilities: "Responsabilités :",
       remote: "Télétravail",
+      onSite: "Sur site",
       fullTime: "Temps plein",
+      contract: "Contrat",
       internship: "Stage",
       alternance: "Alternance",
       freelance: "Freelance",
-      pyramideTitle: "Développeur Full Stack - PYRAMIDE APP SARL AU",
+      pyramideTitle: "Développeur Full Stack - Pyramide",
       pyramideRole: "Développeur Full Stack",
-      pyramideCompany: "PYRAMIDE APP SARL AU",
+      pyramideCompany: "Pyramide",
       pyramideDates: "Juil. 2024 — Aujourd'hui",
       pyramideAltDates: "Nov. 2025 — Aujourd'hui",
-      pyramideAltPlace: "Argenteuil, France",
-      pyramideAltB1: "Installation en France en alternance, poursuite du même produit.",
-      pyramideFtDates: "Juil. 2024 — Nov. 2025",
-      pyramideB1: "Plateforme emplois / formation avec Vue.js, TailwindCSS et Inertia.js.",
-      pyramideB2: "API Laravel, MySQL et intégrations tierces.",
-      pyramideB3: "Sécurité, mises à jour et maintenance.",
+      pyramideAltPlace: "Paris, Île-de-France, France",
+      pyramideAltIntro:
+        "Poursuite du développement et de la montée en charge de Pyramide App, une plateforme multi-tenant servant désormais 19 écoles et des milliers de candidats et d'entreprises.",
+      pyramideAltB1:
+        "Architecture multi-tenant : montée en charge pour 19 écoles, avec isolation sécurisée des données entre milliers de candidats, entreprises, candidatures et offres d'emploi.",
+      pyramideAltB2:
+        "Architecture serveur & performance : séparation de l'infrastructure en serveurs web et base de données dédiés pour optimiser les performances, réduire les goulots d'étranglement et absorber la croissance.",
+      pyramideAltB3:
+        "Redis & files d'attente : intégration de Redis pour le cache, les sessions utilisateur et les jobs en arrière-plan, réduisant la charge base de données aux heures de pointe.",
+      pyramideAltB4:
+        "Optimisation base de données : optimisation des requêtes MySQL complexes et des filtres de recherche pour garder de grands volumes de données rapides et réactifs.",
+      pyramideAltB5:
+        "Intégrations externes : développement et maintenance des intégrations Ypareo API, Microsoft Outlook, SMTP et Brevo pour la synchronisation des données, la gestion des rendez-vous et les communications automatisées.",
+      pyramideFtDates: "Juil. 2024 — Oct. 2025",
+      pyramideFtPlace: "Marrakech, Maroc",
+      pyramideIntro:
+        "Conception initiale et développement full stack de Pyramide App, une plateforme reliant candidats, écoles de formation et entreprises recruteuses.",
+      pyramideB1:
+        "Architecture de la plateforme : conception des workflows UML et de la base MySQL from scratch pour gérer des milliers de profils, programmes de formation et offres d'emploi.",
+      pyramideB2:
+        "4 portails utilisateurs : espaces dédiés candidats, écoles, entreprises et admins avec Laravel et Vue.js.",
+      pyramideB3:
+        "Workflows de recrutement : réservations de rendez-vous candidats/staff, gestion des candidatures, offres d'emploi et outils de communication.",
+      pyramideB4:
+        "API & intégrations : intégration Ypareo API, Microsoft Outlook, SMS, SMTP et services e-mail pour automatiser les échanges de données, calendriers et communications.",
+      pyramideB5:
+        "UI moderne : interfaces responsives avec Vue.js et Tailwind CSS pour une expérience single-page rapide.",
       lecourtTitle: "Développeur Full Stack - Lecourt Consulting",
       lecourtRole: "Développeur Full Stack",
       lecourtCompany: "Lecourt Consulting",
       lecourtSpan: "Avr. 2023 — Juin 2024",
       lecourtDates: "Juin 2023 — Juin 2024",
-      lecourtB1: "Fonctionnalités produit et web scraping pour les clients.",
+      lecourtIntro:
+        "Développement et livraison de plateformes web évolutives, produits SaaS et solutions e-commerce, couvrant déploiement en production, paiements, fonctionnalités temps réel et gestion de données à grande échelle.",
+      lecourtB1:
+        "Créer Mon Entreprise : passage du MVP à la production, déploiement sur VPS, intégration Stripe, chat live WebSockets et workflows automatisés de documents juridiques.",
+      lecourtB2:
+        "Annuaire Franchise : plateforme servant 3 000+ franchises actives en France, avec React, Tailwind CSS, API Laravel, abonnements Stripe et WebSockets.",
+      lecourtB3:
+        "Votre Assistant Marketing Maroc : plateforme e-commerce personnalisable avec catalogues dynamiques et tableau de bord admin (Laravel, Livewire, Alpine.js), permettant aux magasins de gérer produits et données en autonomie.",
       wpTitle: "Développeur WordPress",
       wpRole: "Développeur WordPress",
       wpCompany: "Freelance",
-      wpDates: "Avr. 2022 — Aujourd'hui",
-      wpB1: "Thèmes, plugins et optimisation de sites.",
-      internTitle: "Développeur Full Stack Laravel - Lecourt Consulting",
-      internRole: "Développeur Laravel",
+      wpDates: "Avr. 2022 — Août 2024",
+      wpIntro:
+        "Livraison de sites et outils WordPress sur mesure pour plusieurs clients, de la conception jusqu'à la mise en production.",
+      wpB1:
+        "Développement sur mesure : thèmes et plugins légers, en évitant les page builders lourds et les dépendances inutiles.",
+      wpB2:
+        "Performance & SEO : interfaces responsives en CSS, améliorant la vitesse, l'expérience mobile et la visibilité search.",
+      wpB3:
+        "Gestion de projet de bout en bout : de la conception et du développement jusqu'aux tests et au déploiement en production.",
+      internTitle: "Développeur Full Stack - Lecourt Consulting",
+      internRole: "Développeur Full Stack",
       internCompany: "Lecourt Consulting",
-      internDates: "Avr. 2023 — Juin 2023",
-      internB1: "Contribution aux projets Laravel.",
-      esefaTitle: "Développeur Full Stack PHP - École Supérieure de l'Éducation et de la Formation, Agadir",
-      esefaRole: "Développeur PHP",
-      esefaCompany: "ESEF Agadir",
+      internDates: "Avr. 2023 — Mai 2023",
+      internIntro:
+        "Construction du MVP de Créer Mon Entreprise, une plateforme en ligne aidant les entrepreneurs en France à créer leur entreprise.",
+      internB1:
+        "Base de données & architecture : conception de la base relationnelle et de la structure applicative from scratch.",
+      internB2:
+        "4 portails utilisateurs : interfaces clients, comptables, admins et super-admins avec Laravel et Livewire.",
+      internB3:
+        "Automatisation documentaire : génération PDF dynamique de formulaires juridiques prêts pour signature électronique.",
+      esefaTitle: "Développeur Full Stack - ESEFA, Université Ibn Zohr d'Agadir",
+      esefaRole: "Développeur Full Stack",
+      esefaCompany: "ESEFA — Université Ibn Zohr d'Agadir",
       esefaDates: "Avr. 2022 — Mai 2022",
-      esefaB1: "Gestion des absences : classes, étudiants, pointage.",
+      esefaIntro:
+        "Application web de gestion des présences scolaires en ligne, remplaçant les feuilles d'émargement papier pour toutes les classes et étudiants.",
+      esefaB1:
+        "Données scolaires : conception et gestion d'une base MySQL pour des centaines d'étudiants, classes et modules.",
+      esefaB2:
+        "Système complet : développement du front (écrans, CSS) au back (logique métier et authentification).",
+      esefaB3:
+        "Pointage simplifié : les enseignants se connectent, consultent leurs classes et enregistrent les absences rapidement.",
+      eduInstaTitle: "Directeur de projet en infrastructures informatiques sécurisées",
+      eduInstaSchool: "Institut National Supérieur des Technologies Avancées",
+      eduInstaDates: "Sep. 2025 — Août 2027",
+      eduInstaB1: "Cybersécurité",
+      eduInstaB2: "DevOps CI/CD · Docker",
+      eduInstaB3: "Cloud · Azure",
+      eduInstaB4: "Java Spring Boot",
+      eduInstaB5: "ITIL · Kanban",
+      eduInstaB6: "Agile",
+      eduInstaB7: "Deep Learning",
+      eduInstaB8: "Réseaux · CCNA",
+      eduInstaB9: "Power BI",
       edu1Title: "Licence systèmes informatiques & génie logiciel",
       edu1School: "EST Essaouira",
       edu1B1: "MERN",

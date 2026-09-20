@@ -1047,6 +1047,13 @@ section .container {
   border-radius: 999px;
 }
 
+.resume .resume-intro {
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+}
+
 .used-technologies span {
   font-size: 13px;
   background: rgba(255, 255, 255, 0.15);
