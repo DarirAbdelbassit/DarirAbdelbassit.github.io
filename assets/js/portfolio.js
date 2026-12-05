@@ -2,52 +2,21 @@ var portfolioData = [
   {
     key: "0",
     category: "LARAVEL",
-    title: "DarirGigs",
-    typeKey: "projectTypes.personal",
-    imageUrl: "assets/img/portfolio/laravel/darir-gigs/main.png",
+    title: "Menara Car Rental",
+    typeKey: "projectTypes.work",
+    imageUrl: "assets/img/portfolio/laravel/menaracarrental/hero.png",
     images: [
-      "assets/img/portfolio/laravel/darir-gigs/hero.png",
-      "assets/img/portfolio/laravel/darir-gigs/register.png",
-      "assets/img/portfolio/laravel/darir-gigs/single-gig.png",
+      "assets/img/portfolio/laravel/menaracarrental/hero.png",
+      "assets/img/portfolio/laravel/menaracarrental/car.png",
+      "assets/img/portfolio/laravel/menaracarrental/login.png",
     ],
-    projectURL:
-      "https://github.com/DarirAbdelbassit/DarirGigs-Find-post-jobs-projects",
-    linkKey: "projectLinks.github",
+    projectURL: "https://menaracarrental.com/",
+    linkKey: "projectLinks.demo",
     description: {
-      en: "DarirGigs is a modern web application developed using Laravel and Tailwind CSS, serving as a centralized platform for job seekers and project enthusiasts. This user-friendly system allows visitors to explore, submit, and manage job or project listings seamlessly. Key features include the ability to browse through various opportunities, a powerful search functionality, and user authentication for registered individuals. Users can log in to submit new listings, edit existing posts, and manage their submissions effortlessly. With a focus on providing a streamlined experience, DarirGigs connects individuals with diverse opportunities in a convenient and efficient manner.",
-      fr: "DarirGigs est une application web moderne développée avec Laravel et Tailwind CSS. Elle centralise les offres d'emploi et de projets : consultation, dépôt, recherche et authentification. Les utilisateurs inscrits peuvent publier, modifier et gérer leurs annonces facilement.",
+      en: "Menara Car Rental is a car rental platform for Marrakech and the rest of Morocco. Visitors book from Marrakech airport or another pickup point, with dates, times, and an optional different return location. Each vehicle page shows a photo gallery, a daily price, and details such as transmission, fuel, seats, luggage, and air conditioning, plus insurance, options, and pickup terms. An admin area, protected by two-factor authentication, manages reservations, the fleet, and settings.",
+      fr: "Menara Car Rental est une plateforme de location de voitures à Marrakech et dans tout le Maroc. Le visiteur réserve depuis l'aéroport de Marrakech ou un autre lieu, avec dates, heures et un retour différent en option. Chaque fiche véhicule présente une galerie, le prix à la journée et les détails (boîte, carburant, places, bagages, climatisation), ainsi que l'assurance, les options et les conditions de remise. Un espace admin protégé par authentification à deux facteurs gère les réservations, la flotte et les paramètres.",
     },
-    technologies: ["HTML5", "Tailwind CSS", "JavaScript", "Laravel", "MySQL"],
-  },
-  {
-    key: "1",
-    category: "PHP",
-    title: "DarirSettaf Store",
-    typeKey: "projectTypes.final",
-    imageUrl: "assets/img/portfolio/php/e-commerce/main.jpg",
-    images: [
-      "assets/img/portfolio/php/e-commerce/hero.jpg",
-      "assets/img/portfolio/php/e-commerce/products.jpg",
-      "assets/img/portfolio/php/e-commerce/checkout.png",
-      "assets/img/portfolio/php/e-commerce/admin-add-product.png",
-      "assets/img/portfolio/php/e-commerce/UseCaseModel_Admin.jpg",
-    ],
-    projectURL: "https://github.com/DarirAbdelbassit/e-commerce",
-    linkKey: "projectLinks.github",
-    description: {
-      en: "DarirSettaf store is an E-commerce platform that enables visitors to explore a diverse range of electronic products. Visitors have the option to create accounts, granting them customer privileges such as contacting the administration and making purchases through the PayPal payment gateway. Ensuring a seamless experience, the platform features an admin dashboard for handling user inquiries, managing products, and overseeing coupon codes. This setup ensures efficient operations and customer satisfaction on the platform.",
-      fr: "DarirSettaf Store est une boutique en ligne de produits électroniques. Les visiteurs peuvent créer un compte, contacter l'administration et payer via PayPal. Un tableau de bord admin gère les demandes, les produits et les codes promo.",
-    },
-    technologies: [
-      "HTML5",
-      "CSS3",
-      "Bootstrap",
-      "JavaScript",
-      "jQuery",
-      "PHP",
-      "MySQL",
-      "PayPal API",
-    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Laravel", "MySQL"],
   },
   {
     key: "2",
@@ -78,30 +47,22 @@ var portfolioData = [
   },
   {
     key: "3",
-    category: "PHP",
-    title: "ESEFA Attendance System",
-    typeKey: "projectTypes.internship",
-    imageUrl: "assets/img/portfolio/php/absence-manager/login.png",
+    category: "LARAVEL",
+    title: "Cristalline Car",
+    typeKey: "projectTypes.work",
+    imageUrl: "assets/img/portfolio/laravel/cristalinecar/hero.png",
     images: [
-      "assets/img/portfolio/php/absence-manager/login.png",
-      "assets/img/portfolio/php/absence-manager/modules.png",
-      "assets/img/portfolio/php/absence-manager/students-list.png",
+      "assets/img/portfolio/laravel/cristalinecar/hero.png",
+      "assets/img/portfolio/laravel/cristalinecar/cars-list.png",
+      "assets/img/portfolio/laravel/cristalinecar/reservation-stepper.png",
     ],
-    projectURL: "https://github.com/DarirAbdelbassit/Gestion_Absence_ESEFA",
-    linkKey: "projectLinks.github",
+    projectURL: "https://cristallinecar.com/",
+    linkKey: "projectLinks.demo",
     description: {
-      en: "The ESEFA Absence Management System is an application designed for professors at The Higher School of Education and Training - Agadir. Professors can log in to their accounts to access a comprehensive overview of their modules and classes. Within this system, they can efficiently view the list of students in each class and manage attendance records for individual students. This application streamlines the process of tracking and managing student absences.",
-      fr: "Le système de gestion des absences ESEFA est destiné aux professeurs de l'ESEF d'Agadir. Ils se connectent pour consulter leurs modules, classes et listes d'étudiants, puis enregistrer ou retirer les absences.",
+      en: "Cristalline Car is a car rental platform for Morocco. Visitors choose a pickup location, such as Casablanca airport, along with dates and times, then browse vehicles by category with fuel, luggage, seats, transmission, and air conditioning. The reservation continues through a stepper for the vehicle, insurance, and extras such as GPS or a child seat, with a live price summary in MAD.",
+      fr: "Cristalline Car est une plateforme de location de voitures au Maroc. Le visiteur choisit un lieu de prise en charge, comme l'aéroport de Casablanca, ainsi que les dates et heures, puis parcourt les véhicules par catégorie avec carburant, bagages, places, boîte et climatisation. La réservation se poursuit en étapes : véhicule, assurance et options (GPS, siège enfant), avec un récapitulatif du prix en MAD.",
     },
-    technologies: [
-      "HTML5",
-      "CSS3",
-      "Bootstrap",
-      "JavaScript",
-      "jQuery",
-      "PHP",
-      "MySQL",
-    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Laravel", "MySQL"],
   },
   {
     key: "4",
@@ -112,6 +73,7 @@ var portfolioData = [
     images: [
       "assets/img/portfolio/laravel/cme/hero.png",
       "assets/img/portfolio/laravel/cme/forms-list.png",
+      "assets/img/portfolio/laravel/cme/signup.png",
     ],
     projectURL: "https://creermonentreprise.net/",
     linkKey: "projectLinks.demo",
@@ -210,6 +172,81 @@ var portfolioData = [
       "REST API",
     ],
   },
+  {
+    key: "8",
+    category: "PHP",
+    title: "ESEFA Attendance System",
+    typeKey: "projectTypes.internship",
+    imageUrl: "assets/img/portfolio/php/absence-manager/login.png",
+    images: [
+      "assets/img/portfolio/php/absence-manager/login.png",
+      "assets/img/portfolio/php/absence-manager/modules.png",
+      "assets/img/portfolio/php/absence-manager/students-list.png",
+    ],
+    description: {
+      en: "The ESEFA Absence Management System is an application designed for professors at The Higher School of Education and Training - Agadir. Professors can log in to their accounts to access a comprehensive overview of their modules and classes. Within this system, they can efficiently view the list of students in each class and manage attendance records for individual students. This application streamlines the process of tracking and managing student absences.",
+      fr: "Le système de gestion des absences ESEFA est destiné aux professeurs de l'ESEF d'Agadir. Ils se connectent pour consulter leurs modules, classes et listes d'étudiants, puis enregistrer ou retirer les absences.",
+    },
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "JavaScript",
+      "jQuery",
+      "PHP",
+      "MySQL",
+    ],
+  },
+
+  {
+    key: "1",
+    category: "PHP",
+    title: "DarirSettaf Store",
+    typeKey: "projectTypes.final",
+    imageUrl: "assets/img/portfolio/php/e-commerce/main.jpg",
+    images: [
+      "assets/img/portfolio/php/e-commerce/hero.jpg",
+      "assets/img/portfolio/php/e-commerce/products.jpg",
+      "assets/img/portfolio/php/e-commerce/checkout.png",
+      "assets/img/portfolio/php/e-commerce/admin-add-product.png",
+      "assets/img/portfolio/php/e-commerce/UseCaseModel_Admin.jpg",
+    ],
+    description: {
+      en: "DarirSettaf store is an E-commerce platform that enables visitors to explore a diverse range of electronic products. Visitors have the option to create accounts, granting them customer privileges such as contacting the administration and making purchases through the PayPal payment gateway. Ensuring a seamless experience, the platform features an admin dashboard for handling user inquiries, managing products, and overseeing coupon codes. This setup ensures efficient operations and customer satisfaction on the platform.",
+      fr: "DarirSettaf Store est une boutique en ligne de produits électroniques. Les visiteurs peuvent créer un compte, contacter l'administration et payer via PayPal. Un tableau de bord admin gère les demandes, les produits et les codes promo.",
+    },
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "JavaScript",
+      "jQuery",
+      "PHP",
+      "MySQL",
+      "PayPal API",
+    ],
+  },
+  {
+    key: "9",
+    category: "LARAVEL",
+    title: "DarirGigs",
+    typeKey: "projectTypes.personal",
+    imageUrl: "assets/img/portfolio/laravel/darir-gigs/main.png",
+    images: [
+      "assets/img/portfolio/laravel/darir-gigs/hero.png",
+      "assets/img/portfolio/laravel/darir-gigs/register.png",
+      "assets/img/portfolio/laravel/darir-gigs/single-gig.png",
+    ],
+    projectURL:
+      "https://github.com/DarirAbdelbassit/DarirGigs-Find-post-jobs-projects",
+    linkKey: "projectLinks.github",
+    description: {
+      en: "DarirGigs is a modern web application developed using Laravel and Tailwind CSS, serving as a centralized platform for job seekers and project enthusiasts. This user-friendly system allows visitors to explore, submit, and manage job or project listings seamlessly. Key features include the ability to browse through various opportunities, a powerful search functionality, and user authentication for registered individuals. Users can log in to submit new listings, edit existing posts, and manage their submissions effortlessly. With a focus on providing a streamlined experience, DarirGigs connects individuals with diverse opportunities in a convenient and efficient manner.",
+      fr: "DarirGigs est une application web moderne développée avec Laravel et Tailwind CSS. Elle centralise les offres d'emploi et de projets : consultation, dépôt, recherche et authentification. Les utilisateurs inscrits peuvent publier, modifier et gérer leurs annonces facilement.",
+    },
+    technologies: ["HTML5", "Tailwind CSS", "JavaScript", "Laravel", "MySQL"],
+  },
+  
 ];
 var portfolioSwiper;
 var closeModalTimer;
@@ -234,12 +271,30 @@ function projectType(item) {
   return item.typeKey ? t(item.typeKey) : localized(item.type);
 }
 
+function categoryLabel(category) {
+  if (category === "LARAVEL") {
+    return "Laravel";
+  }
+  return category;
+}
+
 function projectLinkTitle(item) {
-  return item.linkKey ? t(item.linkKey) : localized(item.projectUrlTitle);
+  if (item.linkKey) {
+    return t(item.linkKey);
+  }
+  return localized(item.projectUrlTitle);
 }
 
 function hasProjectUrl(url) {
   return Boolean(url) && url !== "#";
+}
+
+function isComingSoon(project) {
+  return project.linkKey === "projectLinks.soon" || project.comingSoon === true;
+}
+
+function hasProjectLink(project) {
+  return hasProjectUrl(project.projectURL) || isComingSoon(project);
 }
 
 function escapeHtml(value) {
@@ -251,7 +306,11 @@ function escapeHtml(value) {
 }
 
 function getProjectLinkHtml(project, extraClass) {
-  var title = escapeHtml(projectLinkTitle(project));
+  if (!hasProjectLink(project)) {
+    return "";
+  }
+
+  var title = escapeHtml(projectLinkTitle(project) || t("projectLinks.soon"));
   if (hasProjectUrl(project.projectURL)) {
     return (
       '<a class="' +
@@ -338,6 +397,15 @@ function initPortfolioSwiper(slideCount) {
 }
 
 function fillPortfolioModal(project) {
+  var linkHtml = getProjectLinkHtml(project, "portfolio-inline-link");
+  var urlRow = linkHtml
+    ? "<li><strong>" +
+      escapeHtml(t("portfolio.url")) +
+      "</strong>: " +
+      linkHtml +
+      "</li>"
+    : "";
+
   document.querySelector(".portfolio-title").textContent = project.title;
   document.querySelector(".portfolio-info ul").innerHTML =
     "<li><strong>" +
@@ -350,11 +418,7 @@ function fillPortfolioModal(project) {
     "</strong>: " +
     escapeHtml(projectType(project)) +
     "</li>" +
-    "<li><strong>" +
-    escapeHtml(t("portfolio.url")) +
-    "</strong>: " +
-    getProjectLinkHtml(project, "portfolio-inline-link") +
-    "</li>";
+    urlRow;
   document.querySelector(".description").textContent = localized(project.description);
   document.getElementById("portfolio-project-action").innerHTML =
     getProjectLinkHtml(project, "portfolio-demo-link");
@@ -442,19 +506,22 @@ document.addEventListener("DOMContentLoaded", function () {
           '<div class="portfolio-wrap" role="button" tabindex="0" aria-label="' +
           escapeHtml(t("portfolio.open", { title: item.title })) +
           '">' +
+          '<div class="portfolio-shot">' +
           '<img src="' +
           escapeHtml(item.imageUrl) +
           '" class="img-fluid" alt="' +
           escapeHtml(item.title) +
           '" />' +
+          '<span class="portfolio-cat">' +
+          escapeHtml(categoryLabel(item.category)) +
+          "</span></div>" +
           '<div class="portfolio-info">' +
-          "<h4>" +
+          '<div class="portfolio-copy"><h4>' +
           escapeHtml(item.title) +
-          "</h4>" +
-          "<h5>" +
+          "</h4><h5>" +
           escapeHtml(projectType(item)) +
-          "</h5>" +
-          '<div class="portfolio-links"><i class="bx bx-plus"></i></div>' +
+          "</h5></div>" +
+          '<span class="portfolio-links" aria-hidden="true"><i class="bx bx-plus"></i></span>' +
           "</div></div></div>"
         );
       })

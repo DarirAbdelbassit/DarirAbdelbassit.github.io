@@ -5,7 +5,7 @@ window.I18N_STRINGS = {
       description:
         "Abdelbassit Darir - Full Stack Web Developer specializing in Laravel, Vue.js, and WordPress. I build secure, scalable, and responsive web products.",
       keywords:
-        "Abdelbassit Darir, Full Stack Web Developer, Laravel, Vue.js, Inertia.js, WordPress, Web Development",
+        "Darir Abdelbassit, Abdelbassit Darir, Full Stack Web Developer, Laravel, Vue.js, Inertia.js, WordPress, Web Development",
       ogLocale: "en_US",
     },
     lang: {
@@ -238,7 +238,7 @@ window.I18N_STRINGS = {
       description:
         "Abdelbassit Darir - Développeur web full stack spécialisé en Laravel, Vue.js et WordPress. Je conçois des produits web sécurisés, évolutifs et responsives.",
       keywords:
-        "Abdelbassit Darir, Développeur Web Full Stack, Laravel, Vue.js, Inertia.js, WordPress, Développement web",
+        "Darir Abdelbassit, Abdelbassit Darir, Développeur Web Full Stack, Laravel, Vue.js, Inertia.js, WordPress, Développement web",
       ogLocale: "fr_FR",
     },
     lang: {

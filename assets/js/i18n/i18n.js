@@ -1,6 +1,5 @@
 (function () {
   var SUPPORTED = ["en", "fr"];
-  var SITE_ORIGIN = "https://darirabdelbassit.website";
   var typedInstance = null;
   var currentLang = "en";
 
@@ -72,22 +71,6 @@
     if (el && value) {
       el.setAttribute(attr, value);
     }
-  }
-
-  function ensureLink(rel, hreflang, href) {
-    var selector = hreflang
-      ? 'link[rel="' + rel + '"][hreflang="' + hreflang + '"]'
-      : 'link[rel="' + rel + '"]';
-    var el = document.querySelector(selector);
-    if (!el) {
-      el = document.createElement("link");
-      el.setAttribute("rel", rel);
-      if (hreflang) {
-        el.setAttribute("hreflang", hreflang);
-      }
-      document.head.appendChild(el);
-    }
-    el.setAttribute("href", href);
   }
 
   function loaderLabel(lang) {
@@ -188,12 +171,9 @@
     setMeta('meta[property="og:locale"]', "content", meta.ogLocale);
     setMeta('meta[property="og:locale:alternate"]', "content", lang === "fr" ? "en_US" : "fr_FR");
 
-    var pageUrl = SITE_ORIGIN + langPath(lang);
-    setMeta('meta[property="og:url"]', "content", pageUrl);
-    ensureLink("canonical", null, pageUrl);
-    ensureLink("alternate", "en", SITE_ORIGIN + "/en/");
-    ensureLink("alternate", "fr", SITE_ORIGIN + "/fr/");
-    ensureLink("alternate", "x-default", SITE_ORIGIN + "/");
+    if (window.SiteSeo) {
+      window.SiteSeo.apply(lang, meta);
+    }
   }
 
   function applyDom(lang) {
